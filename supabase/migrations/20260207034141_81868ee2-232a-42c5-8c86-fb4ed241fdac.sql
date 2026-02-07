@@ -1,0 +1,9 @@
+-- Add new contact fields and visibility toggles for footer
+ALTER TABLE public.events
+ADD COLUMN IF NOT EXISTS tiktok_url TEXT,
+ADD COLUMN IF NOT EXISTS whatsapp_url TEXT,
+ADD COLUMN IF NOT EXISTS show_email BOOLEAN NOT NULL DEFAULT true,
+ADD COLUMN IF NOT EXISTS show_instagram BOOLEAN NOT NULL DEFAULT true,
+ADD COLUMN IF NOT EXISTS show_twitter BOOLEAN NOT NULL DEFAULT true,
+ADD COLUMN IF NOT EXISTS show_tiktok BOOLEAN NOT NULL DEFAULT true,
+ADD COLUMN IF NOT EXISTS show_whatsapp BOOLEAN NOT NULL DEFAULT true;
